@@ -2,6 +2,11 @@
 
 All notable changes to Mac 4 Breakfast. Format based on [Keep a Changelog](https://keepachangelog.com/). **[⬇️ Download the latest](https://www.mac4breakfast.app)**
 
+## [0.3.32] - 2026-11-26
+One fix, for Macs set to Korean.
+### Fixed
+- **Insights no longer quits the app in Korean.** With the app in Korean, opening the Insights tab could quit Mac 4 Breakfast when the Health Forecast showed a falling trend. A translation mistake on our side. Fixed, with a check so it cannot come back. Nothing else changes in this update.
+
 ## [0.3.31] - 2026-11-15
 Live watts that are really live.
 ### Added
