@@ -2,6 +2,21 @@
 
 All notable changes to Mac 4 Breakfast. Format based on [Keep a Changelog](https://keepachangelog.com/). **[⬇️ Download the latest](https://www.mac4breakfast.app)**
 
+## [0.4.0] - 2026-12-02
+Every battery. One glance. And Singularity: plug in, and light pours into the notch.
+### Added
+- **Singularity.** With Pro, a new charging animation: power runs up the edge of your screen and the notch swallows it. Pick it in Settings, next to the comet.
+- **Your devices, up front.** With Pro, your iPhone, Apple Watch, AirPods, mouse and keyboard sit as rings on the Mac tab.
+- **Apple Watch.** Its battery comes through your iPhone. Nothing to add on either. Thank you to Nuvo for asking.
+- **The AirPods case.** Its last level stays on screen while the buds are in your ears, for up to 6 hours.
+- **A forecast past 80%.** Health Forecast keeps going below 80%, with an optional capacity warning on the Power tab. Thank you to Ian for both.
+### Changed
+- **Comet Redefined.** The comet is drawn on the GPU now, and it arrives from the side your charger is on.
+### Fixed
+- **iPhone and Watch stay put.** When Wi-Fi drops for a moment, their last reading stays, with its age, for up to 30 minutes. They also no longer vanish until a restart.
+- **Menu bar percentage that keeps up.** For a few people the number in the menu bar could stop following the battery until they opened the panel. The app now checks the number after every change and repairs it, and reads the battery again right after your Mac wakes. Thank you to the people on [#7](https://github.com/onekapisch/Mac-4-Breakfast/issues/7) for reporting it.
+- **Gauge icon on a dark menu bar.** The battery outline no longer stays dark grey on a dark menu bar.
+
 ## [0.3.32] - 2026-11-26
 One fix, for Macs set to Korean.
 ### Fixed
