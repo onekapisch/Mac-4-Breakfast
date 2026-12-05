@@ -2,6 +2,11 @@
 
 All notable changes to Mac 4 Breakfast. Format based on [Keep a Changelog](https://keepachangelog.com/). **[⬇️ Download the latest](https://www.mac4breakfast.app)**
 
+## [0.4.1] - 2026-12-05
+One fix, for the number in your menu bar.
+### Fixed
+- **A menu bar that keeps up.** On some Macs the battery level in the menu bar could stay on an old number, or miss the charging bolt, until you clicked it. 0.4.0's repair could not see that case. The label is now drawn the way macOS draws its own menu bar items, refreshed on every change and once a minute, and the app notices if macOS holds it back in the background. It also logs what it read and what the menu bar showed, so if it ever happens again a log says exactly where. Thank you to the people on [#7](https://github.com/onekapisch/Mac-4-Breakfast/issues/7) and by email for the reports and the logs. Nothing else changes in this update.
+
 ## [0.4.0] - 2026-12-02
 Every battery. One glance. And Singularity: plug in, and light pours into the notch.
 ### Added
