@@ -2,6 +2,11 @@
 
 All notable changes to Mac 4 Breakfast. Format based on [Keep a Changelog](https://keepachangelog.com/). **[⬇️ Download the latest](https://www.mac4breakfast.app)**
 
+## [0.4.2] - 2026-12-05
+Bug fixes and housekeeping.
+### Fixed
+- **Back to quiet.** In 0.4.1 the menu bar label kept redrawing itself in a loop, which used a lot of CPU and made some Macs run hot. It now redraws only when something it shows changes, and a safeguard limits how often it can redraw at all. Thank you to Nuvo for reporting it so quickly, and sorry for the trouble. The menu bar fix from 0.4.1 stays in.
+
 ## [0.4.1] - 2026-12-05
 One fix, for the number in your menu bar.
 ### Fixed
